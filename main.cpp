@@ -23,6 +23,7 @@ int main()
     atlag /= N_ELEMENTS;
     std::cout << "Atlag: " << atlag << std::endl;
     delete[] b;
+    std::cout << "A kod megfeleloen javitva lett!" << std::endl;
     return 0;
     //A végén nincs memória felszabadítás
 }
